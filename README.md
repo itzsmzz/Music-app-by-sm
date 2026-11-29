@@ -9,6 +9,8 @@
 </p>
 <img src=IMG_20261129_111835.jpg width="250" alt="App Screenshot">
 </p>
+<img src= width="250" alt="App Screenshot">
+</p>
 
 A lightweight and modern music player app for Android inspired by material you ui
 
