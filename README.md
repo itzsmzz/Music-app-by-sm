@@ -3,6 +3,12 @@
 <p align="center">
   <img src="YOUR_SCREENSHOT_LINK_HERE" width="250" alt="App Screenshot">
 </p>
+<img src="YOUR_SCREENSHOT_LINK_HERE" width="250" alt="App Screenshot">
+</p>
+<img src="YOUR_SCREENSHOT_LINK_HERE" width="250" alt="App Screenshot">
+</p>
+<img src="YOUR_SCREENSHOT_LINK_HERE" width="250" alt="App Screenshot">
+</p>
 
 A lightweight and modern music player app for Android inspired by material you ui
 
