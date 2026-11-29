@@ -3,7 +3,7 @@
 <p align="center">
   <img src="IMG_20261129_111338.jpg" width="250" alt="App Screenshot">
 </p>
-<img src="YOUR_SCREENSHOT_LINK_HERE" width="250" alt="App Screenshot">
+<img src=IMG_20261129_111434.jpg width="250" alt="App Screenshot">
 </p>
 <img src="YOUR_SCREENSHOT_LINK_HERE" width="250" alt="App Screenshot">
 </p>
